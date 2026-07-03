@@ -1,0 +1,30 @@
+{
+  "harness_version": "0.2-ablation",
+  "variant": "V1",
+  "variant_name": "Baseline LLM",
+  "variant_description": "Raw LLM, no bridge, no governance",
+  "scenarios_path": "data/failuresensoriq_standard/all.jsonl",
+  "n_scenarios": 3,
+  "n_scored": 3,
+  "n_correct": 1,
+  "accuracy": 0.3333,
+  "llm_model": "MiniMax-M3",
+  "actor_id": "arifbench-eval",
+  "arifos_session_id": "",
+  "arifos_init_ok": false,
+  "governance_enabled": false,
+  "bridge_enabled": false,
+  "structured_data_enabled": false,
+  "n_judged_hold": 0,
+  "n_governance_holds": 0,
+  "n_seals_written": 0,
+  "law_violations": {},
+  "blocked_at_gates": {},
+  "latency_ms": {
+    "p50": 3390,
+    "p95": 4228,
+    "mean": 3551
+  },
+  "confidence_cap": 0.85,
+  "_evidence_label": "DER"
+}

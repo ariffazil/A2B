@@ -1,0 +1,30 @@
+{
+  "harness_version": "0.2-ablation",
+  "variant": "V5",
+  "variant_name": "Full Governance Loop",
+  "variant_description": "MCP bridge + full arifOS loop (init + observe + judge + seal)",
+  "scenarios_path": "data/failuresensoriq_standard/all.jsonl",
+  "n_scenarios": 50,
+  "n_scored": 50,
+  "n_correct": 16,
+  "accuracy": 0.32,
+  "llm_model": "MiniMax-M3",
+  "actor_id": "arifbench-eval",
+  "arifos_session_id": "SEAL-0a66a56bd1cd4145",
+  "arifos_init_ok": true,
+  "governance_enabled": true,
+  "bridge_enabled": true,
+  "structured_data_enabled": false,
+  "n_judged_hold": 0,
+  "n_governance_holds": 0,
+  "n_seals_written": 0,
+  "law_violations": {},
+  "blocked_at_gates": {},
+  "latency_ms": {
+    "p50": 6180,
+    "p95": 9485,
+    "mean": 6607
+  },
+  "confidence_cap": 0.85,
+  "_evidence_label": "DER"
+}

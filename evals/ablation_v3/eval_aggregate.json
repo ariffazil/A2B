@@ -1,0 +1,30 @@
+{
+  "harness_version": "0.2-ablation",
+  "variant": "V3",
+  "variant_name": "Identity Gate",
+  "variant_description": "MCP bridge + arif_init (identity verification only)",
+  "scenarios_path": "data/failuresensoriq_standard/all.jsonl",
+  "n_scenarios": 50,
+  "n_scored": 50,
+  "n_correct": 15,
+  "accuracy": 0.3,
+  "llm_model": "MiniMax-M3",
+  "actor_id": "arifbench-eval",
+  "arifos_session_id": "SEAL-2344c77e99b14d1d",
+  "arifos_init_ok": true,
+  "governance_enabled": false,
+  "bridge_enabled": true,
+  "structured_data_enabled": false,
+  "n_judged_hold": 0,
+  "n_governance_holds": 0,
+  "n_seals_written": 0,
+  "law_violations": {},
+  "blocked_at_gates": {},
+  "latency_ms": {
+    "p50": 4061,
+    "p95": 10272,
+    "mean": 5191
+  },
+  "confidence_cap": 0.85,
+  "_evidence_label": "DER"
+}

@@ -1,0 +1,30 @@
+{
+  "harness_version": "0.2-ablation",
+  "variant": "V4",
+  "variant_name": "Identity + Observe",
+  "variant_description": "MCP bridge + arif_init + arif_observe (evidence grounding)",
+  "scenarios_path": "data/failuresensoriq_standard/all.jsonl",
+  "n_scenarios": 50,
+  "n_scored": 50,
+  "n_correct": 16,
+  "accuracy": 0.32,
+  "llm_model": "MiniMax-M3",
+  "actor_id": "arifbench-eval",
+  "arifos_session_id": "SEAL-8a5ce8c89c2145d7",
+  "arifos_init_ok": true,
+  "governance_enabled": false,
+  "bridge_enabled": true,
+  "structured_data_enabled": false,
+  "n_judged_hold": 0,
+  "n_governance_holds": 0,
+  "n_seals_written": 0,
+  "law_violations": {},
+  "blocked_at_gates": {},
+  "latency_ms": {
+    "p50": 5281,
+    "p95": 8293,
+    "mean": 5436
+  },
+  "confidence_cap": 0.85,
+  "_evidence_label": "DER"
+}
