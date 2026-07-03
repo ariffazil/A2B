@@ -1,5 +1,6 @@
 # A2B Deep Research Brief — Dual-Projection Strategy
 **Date:** 2026-07-03 | **Researcher:** FORGE (Brave Search × 8 queries) | **For:** Arif (F13 SOVEREIGN)
+**CORRECTION:** Original brief had wrong year calculations. Fixed. Today is July 3, 2026. IJCAI/KDD/NeurIPS 2026 all closed. AAAI 2027 (Jul 28) is the only near-term window.
 
 ---
 
@@ -49,14 +50,14 @@
 
 ### Gap Identified
 
-- **First Cycle deadline is July 31, 2025** — 28 days away. This is TIGHT. The ablation matrix isn't complete.
-- **Second Cycle (Feb 2026)** is more realistic and allows the Datasets & Benchmarks track
+- **KDD 2026 both cycles already closed** (Cycle 1 Jul 2025, Cycle 2 Feb 2026). Conference is Aug 9-13, 2026.
+- **Next target: KDD 2027 Cycle 1 (~Jul 2027)** — 12 months away
 - Current data (34% vs 28%) is not compelling for KDD — need registered-actor runs showing governance helps (not just blocks)
 
 ### Recommended Actions
 
-- **Target KDD Second Cycle (February 2026)** — not First Cycle
-- Consider **Datasets & Benchmarks track** (second cycle) — A2B is a benchmark contribution
+- **Target KDD 2027** — not 2026
+- Consider **Datasets & Benchmarks track** — A2B is a benchmark contribution
 - Build the industrial-reliability framing: "governance reduces unsafe actions by X% while maintaining Y% task success"
 - Need hard numbers on: unsafe action block rate, hallucination rate under governance, trace completeness
 
@@ -114,7 +115,8 @@
 
 ### Recommended Actions
 
-- **Target IJCAI Main Track (January 2026)** — strong formal contribution
+- **IJCAI 2026 main track already closed** (Jan 19, 2026). Conference Aug 15-21.
+- **Target IJCAI 2027 (~Jan 2027)** — 6 months away
 - Frame arifOS F1-F13 as runtime constitutional governance (vs. Anthropic's training-time CAI)
 - Connect to BDI/normative MAS tradition explicitly
 - Position identity airlock as novel contribution (agent must prove authority before acting)
@@ -290,27 +292,36 @@
 
 ---
 
-## 10. Submission Timeline
+## 10. Submission Timeline (CORRECTED — today is July 3, 2026)
 
-### Confirmed Deadlines
+### Already Passed
 
-| Venue | Track | Deadline | Conference |
-|-------|-------|----------|-----------|
-| **KDD 2026 Cycle 1** | Research/ADS | **July 31, 2025** (28 days) | Aug 9-13, 2026 |
-| **KDD 2026 Cycle 2** | Research/ADS/Datasets | **February 1, 2026** | Aug 9-13, 2026 |
-| **IJCAI 2026 Main** | Main Track | **January 19, 2026** | Aug 15-21, 2026 |
-| **IJCAI 2026 Demo** | Demo Track | **February 16, 2026** | Aug 15-21, 2026 |
-| **IJCAI 2026 Workshop** | Workshop Proposals | **February 6, 2026** | Aug 15-17, 2026 |
+| Venue | Deadline | Status |
+|-------|----------|--------|
+| IJCAI 2026 Main Track | Jan 19, 2026 | CLOSED (conference Aug 15-21) |
+| KDD 2026 Cycle 1 | Jul 2025 | CLOSED |
+| KDD 2026 Cycle 2 | Feb 2026 | CLOSED (conference Aug 9-13) |
+| NeurIPS 2026 Main | May 6, 2026 | CLOSED (conference Dec 6-12) |
+| ICML 2026 | Jan 28, 2026 | CLOSED (conference Jul 6-11) |
+
+### Upcoming Deadlines
+
+| Venue | Deadline | Days Left | Conference |
+|-------|----------|-----------|-----------|
+| **AAAI 2027** | **Abstract Jul 21 / Full Jul 28, 2026** | **25 days** | Feb 16-23, 2027, Montreal |
+| KDD 2027 Cycle 1 | ~Jul 2027 | ~12 months | Aug 2027 |
+| IJCAI 2027 | ~Jan 2027 | ~6 months | 2027 |
+| NeurIPS 2027 | ~May 2027 | ~10 months | Dec 2027 |
 
 ### Recommended Order
 
 ```
-1. IJCAI 2026 Main Track — January 19, 2026 (formal contribution, agent governance)
-2. KDD 2026 Cycle 2 Datasets & Benchmarks — February 1, 2026 (benchmark contribution)
-3. IJCAI 2026 Demo Track — February 16, 2026 (live system demo)
+1. AAAI 2027 — Abstract Jul 21, Paper Jul 28, 2026 (25 DAYS — tight but possible)
+2. IJCAI 2027 — ~Jan 2027 (formal contribution, agent governance)
+3. KDD 2027 Cycle 1 — ~Jul 2027 (benchmark contribution)
 ```
 
-**Do NOT submit to KDD Cycle 1 (July 31, 2025)** — 28 days is insufficient. Ablation matrix not complete. No registered-actor runs.
+**AAAI 2027 is the only near-term window.** 25 days to abstract. Full paper 7 days after that. This is TIGHT but achievable if the ablation runs start immediately.
 
 ### Can the Same Artifact Be Submitted to Both?
 
@@ -318,7 +329,7 @@
 - Different rhetorical framing (numbers vs. formalism)
 - Different primary contribution claim
 - Same underlying experiment and data
-- IJCAI and KDD are different organizations — no conflict
+- AAAI, IJCAI, and KDD are different organizations — no conflict
 - Self-citation between submissions is expected
 
 ---
@@ -332,7 +343,7 @@
 | Governance | ✅ Novel — runtime constitutional, identity airlock | Need formal comparison to CAI/BDI |
 | Data | ⚠️ Partial — 2 runs (50 each), need registered-actor | Need n=100, 6-variant ablation |
 | Framing | ⚠️ Partial — IJCAI paper drafted, KDD missing | Need KDD industrial framing |
-| Timeline | ⚠️ Tight — IJCAI Jan 2026, KDD Feb 2026 | 6 months to build full ablation |
+| Timeline | ⚠️ Tight — AAAI 2027 Jul 28 (25 days), IJCAI 2027 Jan, KDD 2027 Jul | AAAI 2027 is the only near-term window |
 | Novelty | ✅ Strong — first governed agent benchmark evaluation | Need to position against safety benchmarks |
 
 ### The One-Line Pitch
