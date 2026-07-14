@@ -1,0 +1,63 @@
+{
+  "started_servers": [
+    {
+      "server": "iot",
+      "tool_count": 7,
+      "start_ms": 459
+    },
+    {
+      "server": "utilities",
+      "tool_count": 3,
+      "start_ms": 444
+    },
+    {
+      "server": "fmsr",
+      "tool_count": 2,
+      "start_ms": 485
+    },
+    {
+      "server": "wo",
+      "tool_count": 14,
+      "start_ms": 576
+    }
+  ],
+  "tool_calls": [
+    {
+      "tool": "iot.sites",
+      "result": {
+        "sites": [
+          "MAIN",
+          "NORTH"
+        ]
+      }
+    },
+    {
+      "tool": "iot.assets",
+      "result": {
+        "site": "MAIN",
+        "count": 5
+      }
+    },
+    {
+      "tool": "iot.asset_sensors",
+      "result": {
+        "asset": "Chiller 6",
+        "sensor_count": 12
+      }
+    },
+    {
+      "tool": "fmsr.get_failure_modes",
+      "ok": true
+    },
+    {
+      "tool": "wo.list_workorders",
+      "ok": true
+    },
+    {
+      "tool": "utilities.current_date_time",
+      "result": "{\n  \"currentDateTime\": \"2026-07-03T15:09:55.117852Z\",\n  \"cur"
+    }
+  ],
+  "errors": [],
+  "audit_log_size": 6
+}

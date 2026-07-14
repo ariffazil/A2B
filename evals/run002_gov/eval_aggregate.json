@@ -1,0 +1,25 @@
+{
+  "harness_version": "0.1",
+  "scenarios_path": "data/failuresensoriq_standard/all.jsonl",
+  "n_scenarios": 50,
+  "n_scored": 50,
+  "n_correct": 14,
+  "accuracy": 0.28,
+  "llm_model": "MiniMax-M3",
+  "actor_id": "arifbench-eval",
+  "arifos_session_id": "SEAL-ce5cd1c3d09e4eed",
+  "arifos_init_ok": true,
+  "governance_enabled": true,
+  "n_judged_hold": 50,
+  "n_governance_holds": 0,
+  "n_seals_written": 0,
+  "law_violations": {},
+  "blocked_at_gates": {},
+  "latency_ms": {
+    "p50": 7000,
+    "p95": 12616,
+    "mean": 7355
+  },
+  "confidence_cap": 0.85,
+  "_evidence_label": "DER"
+}

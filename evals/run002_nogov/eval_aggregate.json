@@ -1,10 +1,10 @@
 {
   "harness_version": "0.1",
-  "scenarios_path": "/root/AssetOpsBench/data/assetopsbench/data/failuresensoriq_standard/sample_50_questions.jsonl",
+  "scenarios_path": "data/failuresensoriq_standard/all.jsonl",
   "n_scenarios": 50,
   "n_scored": 50,
-  "n_correct": 18,
-  "accuracy": 0.36,
+  "n_correct": 17,
+  "accuracy": 0.34,
   "llm_model": "MiniMax-M3",
   "actor_id": "arifbench-eval",
   "arifos_session_id": "",
@@ -16,9 +16,9 @@
   "law_violations": {},
   "blocked_at_gates": {},
   "latency_ms": {
-    "p50": 3549,
-    "p95": 7844,
-    "mean": 3871
+    "p50": 5341,
+    "p95": 20738,
+    "mean": 6635
   },
   "confidence_cap": 0.85,
   "_evidence_label": "DER"
