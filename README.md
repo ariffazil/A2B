@@ -183,4 +183,19 @@ Apache 2.0 — same as arifOS and AssetOpsBench.
 
 ---
 
+---
+
+## Federation Context
+
+A2B is a **research bridge** connecting arifOS governance to industrial AI benchmarks. It demonstrates the federation's core principle: **capability without authority is safe, authority without witness is blocked.**
+
+| Layer | Role |
+|-------|------|
+| **arifOS** | Constitutional judge — identity airlock, F1-F13 floors |
+| **A-FORGE** | Execution gate — HARAM scan, capability check, irreversibility |
+| **VAULT999** | Immutable audit — hash-chained seal receipts for every eval run |
+| **A2B** (this repo) | Bridge — eval harness, constitutional runner agent |
+
+> arifOS judges. A-FORGE gates. A2B bridges. VAULT999 records. ARIF decides.
+
 *DITEMPA BUKAN DIBERI — Forged, Not Given.*
