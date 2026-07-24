@@ -25,6 +25,20 @@ substrate that ensures every action is **authorized, auditable, and reversible-b
 The IJCAI 2026 submission demonstrates: **identity airlocks work** — 50/50 unauthorized
 execution attempts correctly blocked with zero false negatives and negative latency overhead.
 
+```mermaid
+graph LR
+    BENCH[🏭 AssetOpsBench<br/>FailureSensorIQ MCQ] -->|scenarios| HARNESS[⚙️ eval_harness.py]
+    HARNESS -->|direct| LLM[🧠 MiniMax-M3<br/>LLM Answer]
+    HARNESS -->|governed| ARIFOS[⚖️ arifOS MCP :8088]
+    ARIFOS -->|arif_init| SESSION[Session]
+    SESSION -->|arif_judge| VERDICT{Identity<br/>Airlock}
+    VERDICT -->|HOLD 50/50| BLOCK[🚫 Blocked<br/>Zero Seals]
+    VERDICT -->|SEAL 0/50| SEAL[✅ Would Execute]
+    LLM -->|parse| RESULT[📊 Compare + Record]
+    RESULT --> EVALS[(evals/ Disk)]
+    ARIFOS --> VAULT[(VAULT999)]
+```
+
 ## Architecture
 
 ```
