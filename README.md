@@ -188,7 +188,7 @@ Structured eval results are also available as a HuggingFace dataset:
 ## Related
 
 - [arifOS Federation](https://github.com/ariffazil/arifOS) — Constitutional kernel
-- [AAA Control Plane](https://github.com/ariffazil/AAA) — Agent registry + cockpit
+- [AAA Control Plane](https://aaa.arif-fazil.com) — Agent registry + cockpit (private source repository)
 - [AssetOpsBench (IBM Research)](https://github.com/IBM/AssetOpsBench) — Upstream benchmark
 
 ## License
